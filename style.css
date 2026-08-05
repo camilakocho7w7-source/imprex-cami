@@ -1,0 +1,150 @@
+body {
+    background-color: #f8f3ff;
+    color: #4a3b52;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    color: #7b4bb7;
+    font-size: 45px;
+    margin-top: 60px;
+}
+
+h2 {
+    color: #9b6dcc;
+    font-size: 28px;
+}
+
+p {
+    font-size: 20px;
+}.mariposa {
+  position: fixed;
+  font-size: 25px;
+  animation: volar 8s linear infinite;
+  z-index: 10;
+}
+
+@keyframes volar {
+  0% {
+    left: -50px;
+    top: 30%;
+    transform: rotate(0deg);
+  }
+  25% {
+    left: 25%;
+    top: 20%;
+    transform: rotate(15deg);
+  }
+  50% {
+    left: 50%;
+    top: 35%;
+    transform: rotate(0deg);
+  }
+  75% {
+    left: 75%;
+    top: 25%;
+    transform: rotate(-10deg);
+  }
+  100% {
+    left: 100%;
+    top: 30%;
+    transform: rotate(0deg);
+  }
+}/* Variaciones de tamaño y tiempo para cada mariposa */
+.m1 {
+  font-size: 20px;
+  animation-duration: 10s;
+  animation-delay: 0s;
+}
+
+.m2 {
+  font-size: 32px;
+  animation-duration: 7s;
+  animation-delay: 2s;
+}
+
+.m3 {
+  font-size: 18px;
+  animation-duration: 12s;
+  animation-delay: 4s;
+}
+
+.m4 {
+  font-size: 26px;
+  animation-duration: 9s;
+  animation-delay: 1s;
+}/* Estilo general de la página */
+body {
+  background-color: #f5efff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Tarjeta central */
+.tarjeta {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+h1 {
+  color: #5c2a9d;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #7b42c3;
+  font-size: 1.1rem;
+  font-weight: normal;
+}
+
+.bienvenida {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.servicios {
+  text-align: left;
+  margin: 20px 0;
+  background-color: #f9f5ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.servicios h3 {
+  color: #5c2a9d;
+  margin-top: 0;
+}
+
+.servicios ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.servicios li {
+  padding: 6px 0;
+  color: #444;
+}
+
+/* Botón de WhatsApp */
+.btn-whatsapp {
+  display: inline-block;
+  background-color: #25d366;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 10px;
+}
